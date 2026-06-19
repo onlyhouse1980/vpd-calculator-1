@@ -1,16 +1,22 @@
 import './globals.css';
 
+export const viewport = {
+  themeColor: '#10B981',
+  width: 'device-width',
+  initialScale: 1.0,
+  maximumScale: 1.0,
+  userScalable: false,
+};
+
 export const metadata = {
   title: 'VPD Calculator',
   description: 'Vapor Pressure Deficit calculator for growers',
-  manifest: '/manifest.json',   // optional, if we add a real manifest
-  themeColor: '#10B981',
+  manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
     title: 'VPD Calc',
     statusBarStyle: 'black-translucent',
   },
-  viewport: 'width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no',
 };
 
 export default function RootLayout({ children }) {

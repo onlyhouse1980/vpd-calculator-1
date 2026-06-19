@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 
 // Pre‑defined VPD ranges (exactly from original)
 const ranges = [
@@ -17,6 +17,15 @@ export default function HomePage() {
   const [rh, setRh] = useState(65);
   // Modal state
   const [modalOpen, setModalOpen] = useState(false);
+
+  // Register service worker for installable PWA
+  useEffect(() => {
+    if (typeof window !== 'undefined' && 'serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js')
+        .then((reg) => console.log('Service Worker registered:', reg.scope))
+        .catch((err) => console.error('Service Worker registration failed:', err));
+    }
+  }, []);
 
   // VPD calculation using the exact formula from original
   const svp = 0.61078 * Math.exp((17.27 * temp) / (temp + 237.3));
