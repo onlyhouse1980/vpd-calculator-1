@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Background Gauge Track (Light Green) -->
+  <path d="M 25 95 A 50 50 0 1 1 95 95" fill="none" stroke="#d1fae5" stroke-width="14" stroke-linecap="round"/>
+  
+  <!-- Active Gauge Dial (Emerald Green) -->
+  <path d="M 25 95 A 50 50 0 0 1 60 10" fill="none" stroke="#10b981" stroke-width="14" stroke-linecap="round"/>
+  
+  <!-- Central Leaf -->
+  <path d="M 60 80 C 40 75, 40 40, 60 30 C 80 40, 80 75, 60 80 Z" fill="#10b981"/>
+  
+  <!-- Leaf Stem -->
+  <path d="M 60 80 L 60 92" stroke="#10b981" stroke-width="8" stroke-linecap="round"/>
+</svg>
